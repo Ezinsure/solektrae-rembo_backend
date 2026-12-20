@@ -1,4 +1,3 @@
-// Each key MUST match a column on the Customer entity.
 export const FIELD_CATALOG = [
   // Family
   { key: "fatherName", group: "family", type: "text",
@@ -31,5 +30,4 @@ export const FIELD_GROUPS = [
   { key: "personal", label: "Personal" },
   { key: "address", label: "Address" },
 ];
-
 export type ServiceField = { key: string; required: boolean };
