@@ -67,5 +67,4 @@ UserRouter.patch(
   authorize(UserRole.ADMIN, UserRole.DEV),
   assignUserRole,
 );
-
 export default UserRouter;
